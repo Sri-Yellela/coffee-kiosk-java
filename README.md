@@ -1,24 +1,24 @@
-﻿# Coffee Kiosk
+﻿# Coffee Kiosk Java
 
-A Java kiosk demo for preparing beverages with a template method pattern implementation.
+A Java kiosk demo that models beverage preparation using the Template Method design pattern.
 
 ## Tech Stack
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 ## Features
-- Defines beverage preparation flow with a base Beverage abstraction
-- Implements Coffee and Tea beverage variants
-- Demonstrates the Template Method design pattern from a runnable demo class
+- Defines a shared beverage preparation flow
+- Implements Coffee and Tea variants
+- Provides a runnable TemplateMethodPatternDemo entry point
 
 ## Getting Started
 
 ### Prerequisites
-Java JDK 17 or newer; IntelliJ IDEA or another Java IDE is optional.
+Java JDK 17 or newer.
 
 ### Installation
-1. Open the project folder in IntelliJ IDEA or another Java IDE.
-1. Compile the files under `src/`.
-1. Run the main class, usually `Main.java` or the demo class named in `src/`.
+1. Open the project folder in a Java IDE or terminal.
+1. Compile the Java files under `src/`.
+1. Run the main/demo class listed in the source tree.
 
 ## Project Structure
 ```text
@@ -26,10 +26,11 @@ Java JDK 17 or newer; IntelliJ IDEA or another Java IDE is optional.
 - src
 - .gitignore
 - Coffee KIOSK.iml
+- README.md
 ```
 
-## Course Context
-Sree Java coursework.
+## Academic Context
+Developed as a Java academic project.
 
 ---
 *Academic project - not intended for production use.*
